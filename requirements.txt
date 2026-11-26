@@ -1,0 +1,7 @@
+flask>=3.0
+pandas
+joblib 
+scikit-learn
+gunicorn
+
+
